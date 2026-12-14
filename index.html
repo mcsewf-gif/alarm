@@ -208,14 +208,14 @@
         <button class="toggle-ampm" id="toggleAmPmBtn">切换 上/下午</button>
       </div>
 
-      <!-- 核心：同步完整日期时间到 iOS 快捷指令（日历静音震动） -->
-      <button class="btn btn-ios" id="iosShortcutBtn" disabled>
-        📅 同步到 iPhone 日历提醒（只震不响）
-      </button>
-
-      <!-- 备用：当前网页亮屏内倒计时提醒 -->
+      <!-- 已调换位置：网页内倒计时按钮在前 -->
       <button class="btn btn-local" id="startLocalBtn" disabled>
         仅在当前网页内倒计时（需保持亮屏）
+      </button>
+
+      <!-- 已调换位置：iOS 日历提醒按钮在后 -->
+      <button class="btn btn-ios" id="iosShortcutBtn" disabled>
+        📅 同步到 iPhone 日历提醒（只震不响）
       </button>
     </div>
 
