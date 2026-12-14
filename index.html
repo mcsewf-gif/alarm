@@ -198,7 +198,13 @@
     </header>
 
     <div class="card input-wrap">
+      <!-- 第 1 个：数字输入框 -->
       <input id="timeInput" type="tel" inputmode="numeric" maxlength="4" placeholder="输入数字 如 312" autofocus />
+
+      <!-- 第 2 个（从上数第二）：同步到 iPhone 日历提醒按钮 -->
+      <button class="btn btn-ios" id="iosShortcutBtn" disabled>
+        📅 同步到 iPhone 日历提醒（只震不响）
+      </button>
 
       <div class="parsed-box" id="parsedBox" style="display:none;">
         <div>
@@ -208,14 +214,9 @@
         <button class="toggle-ampm" id="toggleAmPmBtn">切换 上/下午</button>
       </div>
 
-      <!-- 已调换位置：网页内倒计时按钮在前 -->
+      <!-- 仅在当前网页内倒计时按钮 -->
       <button class="btn btn-local" id="startLocalBtn" disabled>
         仅在当前网页内倒计时（需保持亮屏）
-      </button>
-
-      <!-- 已调换位置：iOS 日历提醒按钮在后 -->
-      <button class="btn btn-ios" id="iosShortcutBtn" disabled>
-        📅 同步到 iPhone 日历提醒（只震不响）
       </button>
     </div>
 
